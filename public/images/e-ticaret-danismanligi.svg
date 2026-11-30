@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <linearGradient id="commerce" x1="80" y1="40" x2="820" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1E7D7"/>
+      <stop offset="1" stop-color="#E1D4BD"/>
+    </linearGradient>
+    <linearGradient id="box" x1="177" y1="210" x2="574" y2="488" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4B58B"/>
+      <stop offset="1" stop-color="#B18D62"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#commerce)" d="M0 0h900v600H0z"/>
+  <circle cx="737" cy="109" r="63" fill="#E9D1A5"/>
+  <path d="M0 492h900v108H0z" fill="#C8B99F"/>
+  <path d="M156 281 351 174l203 105-198 112-200-110Z" fill="#E3C9A6" stroke="#A7865C" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M156 281v177l200 116V391l-200-110Z" fill="url(#box)" stroke="#A7865C" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M554 279v179L356 574V391l198-112Z" fill="#B99266" stroke="#A7865C" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m276 217 201 112m-69-153-198 110" stroke="#F0E0C6" stroke-width="18" stroke-linecap="round"/>
+  <path d="m356 391 198-112" stroke="#F0E0C6" stroke-width="13"/>
+  <rect x="625" y="183" width="119" height="231" rx="22" fill="#31493D"/>
+  <rect x="636" y="204" width="97" height="184" rx="8" fill="#F5F2E9"/>
+  <rect x="651" y="222" width="66" height="13" rx="6" fill="#D8DFD2"/>
+  <rect x="651" y="247" width="66" height="56" rx="7" fill="#B8C6B2"/>
+  <path d="M653 319h62m-62 17h45" stroke="#879787" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="685" cy="367" r="8" fill="#B68152"/>
+  <path d="M776 457h-94" stroke="#93816A" stroke-width="13" stroke-linecap="round"/>
+</svg>

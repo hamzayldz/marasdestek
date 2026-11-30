@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <linearGradient id="room" x1="95" y1="45" x2="790" y2="575" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0EDE2"/>
+      <stop offset="1" stop-color="#D9DED1"/>
+    </linearGradient>
+    <linearGradient id="radiator" x1="210" y1="176" x2="693" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBFAF4"/>
+      <stop offset="1" stop-color="#D8DED3"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#room)" d="M0 0h900v600H0z"/>
+  <path d="M0 477h900v123H0z" fill="#C7C4B5"/>
+  <path d="M0 474h900" stroke="#ACA995" stroke-width="5"/>
+  <path d="M173 421V196c0-15 12-27 27-27h496c15 0 27 12 27 27v225" fill="url(#radiator)" stroke="#A9B2A5" stroke-width="8"/>
+  <path d="M226 184v215m54-215v215m54-215v215m54-215v215m54-215v215m54-215v215m54-215v215m54-215v215" stroke="#C0C8BC" stroke-width="12"/>
+  <path d="M171 418h555v26H171z" fill="#A8B3A7"/>
+  <path d="M216 444v32m468-32v32" stroke="#9D9F8C" stroke-width="11"/>
+  <path d="M186 425h-40v55h40m540-55h40v55h-40" stroke="#9F9D89" stroke-width="12" stroke-linejoin="round"/>
+  <circle cx="146" cy="477" r="19" fill="#D6A36B" stroke="#99734F" stroke-width="7"/>
+  <path d="M145 458v-25" stroke="#8E987F" stroke-width="10"/>
+  <path d="M752 128v86m-21-43h42" stroke="#C09261" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="752" cy="128" r="29" fill="#F7F1DE" stroke="#C09261" stroke-width="7"/>
+  <path d="M752 128l13-13" stroke="#936E4B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M112 116h176" stroke="#FFFDF7" stroke-width="11" stroke-linecap="round" opacity=".8"/>
+</svg>
