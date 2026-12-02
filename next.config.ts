@@ -1,12 +1,14 @@
 import type { NextConfig } from "next";
 
+const isGitHubPages = process.env.NEXT_PUBLIC_BASE_PATH === "/marasdestek";
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  output: "export",
+  output: isGitHubPages ? "export" : undefined,
   trailingSlash: true,
   basePath: process.env.NEXT_PUBLIC_BASE_PATH ?? "",
   images: {
-    unoptimized: true,
+    unoptimized: isGitHubPages,
   },
 };
 
