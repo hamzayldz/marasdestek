@@ -602,7 +602,7 @@ export const services: Service[] = [
     summary:
       "Ortaokul ve lise düzeyindeki tüm dersler için uzman öğretmenlerle özel ders seçeneklerini değerlendirin.",
     description:
-      "Ortaokul ve lise öğrencilerine yönelik matematik, fen bilimleri, Türkçe, sosyal bilimler, yabancı dil ve diğer derslerde özel ders talebinizi iletin. Öğrencinin sınıf düzeyini, ders hedefini ve tercih ettiği çalışma biçimini paylaşın; uygun öğretmen, ders planı ve ücret doğrudan öğretmenle netleştirilsin. Sabit bir ders fiyatı bulunmaz.",
+      "Ortaokul ve lise öğrencilerine yönelik matematik, fen bilimleri, Türkçe, sosyal bilimler, yabancı dil ve diğer derslerde özel ders talebinizi iletin. Öğrencinin sınıf düzeyini, ders hedefini ve tercih ettiği çalışma biçimini paylaşın; uygun öğretmen, ders planı ve ücret doğrudan öğretmenle netleştirilsin. Ders ücreti, dersin içeriğine ve öğretmenin uzmanlık ve deneyimine göre farklılık gösterebilir.",
     details: [
       {
         title: "Ortaokul ve lise derslerine destek",
@@ -638,7 +638,7 @@ export const services: Service[] = [
     steps: [
       "Öğrencinin sınıfını, ihtiyaç duyduğu dersi ve hedefini paylaşın.",
       "Uygun öğretmenle ders planını, biçimini ve sıklığını değerlendirin.",
-      "Sabit fiyat olmadığından ders ücretini ve koşulları öğretmenle netleştirin.",
+      "Dersin ve öğretmenin özelliklerine göre değişebilen ücreti başlamadan önce öğretmenle netleştirin.",
     ],
     faqs: [
       {
@@ -647,9 +647,9 @@ export const services: Service[] = [
           "Ortaokul ve lise düzeyindeki tüm dersler için talebinizi iletebilirsiniz. Öğretmen uygunluğu ve ders kapsamı, öğrencinin ihtiyacına göre değerlendirilir.",
       },
       {
-        question: "Özel ders ücretleri sabit mi?",
+        question: "Özel ders ücreti neye göre değişir?",
         answer:
-          "Hayır, sabit bir fiyat yoktur. Ücret; dersin düzeyi ve konusu, süresi, sıklığı, ders biçimi ve öğretmenin koşullarına göre değişir. Başlamadan önce toplam ücreti öğretmenle netleştirin.",
+          "Ücret; dersin konusu ve düzeyi ile öğretmenin uzmanlık alanı ve deneyimine göre farklılık gösterebilir. Ders süresi, sıklığı ve çalışma biçimi de ücreti etkileyebilir. Başlamadan önce toplam ücreti öğretmenle netleştirin.",
       },
       {
         question: "Dersler yüz yüze mi yoksa çevrim içi mi yapılır?",
