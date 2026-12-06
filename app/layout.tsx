@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: "%s | Maraş Destek",
   },
   description:
-    "Kahramanmaraş'ta temizlik, halı yıkama, koltuk temizleme, tesisat, evde bakım, e-ticaret, yazılım ve yapay zekâ otomasyonu için bağımsız uzmanlarla buluşun.",
+    "Kahramanmaraş'ta temizlik, tesisat, evde bakım, ortaokul ve lise özel dersleri, yeminli tercümanlık, Osmanlıca transkripsiyon, e-ticaret, yazılım ve yapay zekâ otomasyonu için bağımsız uzmanlarla buluşun.",
   applicationName: "Maraş Destek",
   alternates: { canonical: "/" },
   openGraph: {
@@ -23,13 +23,13 @@ export const metadata: Metadata = {
     siteName: "Maraş Destek",
     title: "Maraş Destek | İhtiyacınıza uygun hizmet, tek noktada",
     description:
-      "Kahramanmaraş'ta farklı alanlardaki hizmet ihtiyaçlarınızı doğru hizmet sağlayıcılarla buluşturan platform.",
+      "Kahramanmaraş'ta farklı alanlardaki hizmet ihtiyaçlarınızı doğru hizmet sağlayıcılarla buluşturan platform. Özel ders, yeminli tercümanlık ve Osmanlıca transkripsiyon seçeneklerini keşfedin.",
   },
   twitter: {
     card: "summary",
     title: "Maraş Destek | İhtiyacınıza uygun hizmet, tek noktada",
     description:
-      "Kahramanmaraş'ta farklı alanlardaki hizmet ihtiyaçlarınızı doğru hizmet sağlayıcılarla buluşturan platform.",
+      "Kahramanmaraş'ta farklı alanlardaki hizmet ihtiyaçlarınızı doğru hizmet sağlayıcılarla buluşturan platform. Özel ders, yeminli tercümanlık ve Osmanlıca transkripsiyon seçeneklerini keşfedin.",
   },
   robots: { index: true, follow: true },
 };

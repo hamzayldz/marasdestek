@@ -593,6 +593,159 @@ export const services: Service[] = [
     ],
     keywords: ["yapay zekâ otomasyonu", "iş süreçleri otomasyonu", "AI danışmanlığı", "yapay zekâ entegrasyonu"],
   },
+  {
+    slug: "ozel-ders",
+    image: "/images/ozel-ders.svg",
+    name: "Ortaokul ve lise özel ders",
+    shortName: "Özel ders",
+    eyebrow: "Eğitim desteği",
+    summary:
+      "Ortaokul ve lise düzeyindeki tüm dersler için uzman öğretmenlerle özel ders seçeneklerini değerlendirin.",
+    description:
+      "Ortaokul ve lise öğrencilerine yönelik matematik, fen bilimleri, Türkçe, sosyal bilimler, yabancı dil ve diğer derslerde özel ders talebinizi iletin. Öğrencinin sınıf düzeyini, ders hedefini ve tercih ettiği çalışma biçimini paylaşın; uygun öğretmen, ders planı ve ücret doğrudan öğretmenle netleştirilsin. Sabit bir ders fiyatı bulunmaz.",
+    details: [
+      {
+        title: "Ortaokul ve lise derslerine destek",
+        description:
+          "Öğrencinin seviyesine, okul programına ve öğrenme hedeflerine göre ders kapsamı belirlenir. Konu tekrarı, ödev desteği ve sınav hazırlığı gibi ihtiyaçları talep sırasında belirtin.",
+        points: [
+          "Ortaokul ve lise düzeyindeki tüm dersler için öğretmen seçenekleri",
+          "Matematik, fen, Türkçe, sosyal bilimler ve yabancı dil dersleri",
+          "Konu anlatımı, soru çözümü ve sınav hazırlığı ihtiyaçları",
+        ],
+      },
+      {
+        title: "Öğrenciye uygun ders planı",
+        description:
+          "Ders öncesinde öğrencinin sınıfını, mevcut seviyesini ve hedefini öğretmenle paylaşın. Ders süresi, sıklığı, yüz yüze veya çevrim içi çalışma biçimi ve kullanılacak materyaller birlikte kararlaştırılır.",
+        points: [
+          "Öğrencinin sınıf düzeyi ve öncelikli konularının belirlenmesi",
+          "Ders biçimi, süresi ve haftalık çalışma planının kararlaştırılması",
+          "İlerleme takibi ve veliyle iletişim beklentilerinin konuşulması",
+        ],
+      },
+    ],
+    pricingFactors: [
+      "Dersin düzeyi, konusu ve öğrencinin ihtiyacı",
+      "Ders süresi, sıklığı ve çalışma biçimi",
+      "Öğretmenin deneyimi, konumu ve ulaşım koşulları",
+    ],
+    benefits: [
+      "Ortaokul ve lise dersleri için uzman öğretmen seçeneklerini değerlendirme",
+      "Öğrencinin hedeflerine uygun ders planı oluşturma",
+      "Ücret ve ders koşullarını başlamadan önce öğretmenle netleştirme",
+    ],
+    steps: [
+      "Öğrencinin sınıfını, ihtiyaç duyduğu dersi ve hedefini paylaşın.",
+      "Uygun öğretmenle ders planını, biçimini ve sıklığını değerlendirin.",
+      "Sabit fiyat olmadığından ders ücretini ve koşulları öğretmenle netleştirin.",
+    ],
+    faqs: [
+      {
+        question: "Hangi sınıf ve dersler için özel ders alabilirim?",
+        answer:
+          "Ortaokul ve lise düzeyindeki tüm dersler için talebinizi iletebilirsiniz. Öğretmen uygunluğu ve ders kapsamı, öğrencinin ihtiyacına göre değerlendirilir.",
+      },
+      {
+        question: "Özel ders ücretleri sabit mi?",
+        answer:
+          "Hayır, sabit bir fiyat yoktur. Ücret; dersin düzeyi ve konusu, süresi, sıklığı, ders biçimi ve öğretmenin koşullarına göre değişir. Başlamadan önce toplam ücreti öğretmenle netleştirin.",
+      },
+      {
+        question: "Dersler yüz yüze mi yoksa çevrim içi mi yapılır?",
+        answer:
+          "Dersin yüz yüze veya çevrim içi yapılması öğretmenin imkânlarına ve tarafların tercihine bağlıdır. Uygun biçimi ve varsa ulaşım koşullarını önceden kararlaştırın.",
+      },
+    ],
+    keywords: [
+      "Kahramanmaraş özel ders",
+      "Maraş özel ders",
+      "ortaokul özel ders",
+      "lise özel ders",
+      "tüm dersler özel ders öğretmeni",
+      "özel ders ücretleri",
+    ],
+  },
+  {
+    slug: "tercumanlik",
+    image: "/images/tercumanlik.svg",
+    name: "Çevirmenlik ve yeminli tercümanlık",
+    shortName: "Çevirmenlik",
+    eyebrow: "Dil ve belge hizmetleri",
+    summary:
+      "Çeviri, yeminli tercümanlık ve Osmanlıca belge transkripsiyonu taleplerinizi uzmanlarla değerlendirin.",
+    description:
+      "Genel çeviri, resmî belge çevirisi, yeminli tercümanlık ve Osmanlıca metinlerin transkripsiyonu için ihtiyacınızı iletin. Belgenin dilini, türünü, sayfa sayısını ve teslim tarihini belirtin; uygun uzmanlık, ücret ve teslim koşulları tercümanla netleştirilsin. Noter tasdiki veya apostil gerekiyorsa bu işlemlerin kapsamını ve ücretini ayrıca teyit edin.",
+    details: [
+      {
+        title: "Çeviri ve yeminli tercümanlık",
+        description:
+          "Belgenin kullanım amacı, dili ve teslim edileceği kurum istenen çeviri türünü belirleyebilir. Başvuru veya resmî işlem öncesinde kabul koşullarını ilgili kurumdan öğrenin ve yeminli tercüman imzası ya da noter tasdiki gerekip gerekmediğini doğrulayın.",
+        points: [
+          "Belge ve metinler için çeviri talepleri",
+          "İhtiyaca uygun dillerde yeminli tercümanlık seçenekleri",
+          "Noter tasdiki, apostil ve teslim biçiminin önceden teyit edilmesi",
+        ],
+      },
+      {
+        title: "Osmanlıca transkripsiyon",
+        description:
+          "Osmanlı Türkçesiyle yazılmış belge, arşiv kaydı ve el yazmalarının Latin harflerine aktarılması için transkripsiyon talebi oluşturun. Belgenin görüntü kalitesi, yazı türü ve fiziksel durumu okunabilirliği ve çalışma süresini etkileyebilir.",
+        points: [
+          "Osmanlıca belge ve el yazmalarının Latin harflerine aktarılması",
+          "Belge görselinin ve varsa bilinen tarih veya bağlamın paylaşılması",
+          "Okunamayan bölümler, yazım tercihleri ve teslim formatının konuşulması",
+        ],
+      },
+    ],
+    pricingFactors: [
+      "Belgenin dili, türü, uzunluğu ve içerik uzmanlığı",
+      "Yeminli tercümanlık, noter tasdiki veya apostil gereksinimi",
+      "Osmanlıca belgelerde görüntü kalitesi, yazı biçimi ve okunabilirlik",
+      "Teslim tarihi, çıktı biçimi ve ek kontrol talepleri",
+    ],
+    benefits: [
+      "Çeviri, yeminli tercümanlık ve Osmanlıca transkripsiyon talebini iletme",
+      "Belgenin kullanım amacına uygun hizmet türünü değerlendirme",
+      "Ücret, teslim tarihi ve onay gerekliliklerini iş öncesi netleştirme",
+    ],
+    steps: [
+      "Belge türünü, kaynak ve hedef dilini, kullanım amacını ve teslim tarihini paylaşın.",
+      "Yemin, noter tasdiki veya apostil gibi gereklilikleri ilgili kurumla ve tercümanla teyit edin.",
+      "Ücret, teslim biçimi ve takvimi netleştirerek çalışmayı planlayın.",
+    ],
+    faqs: [
+      {
+        question: "Yeminli tercümanlık hizmeti mevcut mu?",
+        answer:
+          "Evet, yeminli tercümanlık talepleri için hizmet sağlayıcı seçenekleri değerlendirilebilir. Belgenin dili ve kullanım amacı için uygun tercümanlığı, yetki ve teslim koşullarını ilgili kurumla önceden teyit edin.",
+      },
+      {
+        question: "Yeminli çeviri noter tasdikini de içerir mi?",
+        answer:
+          "Noter tasdiki ve apostil, yeminli tercümanlık hizmetinden ayrı işlemler olabilir ve her belge için gerekmeyebilir. Belgeyi sunacağınız kurumdan gereken şartları öğrenip işlem kapsamını ve ek ücretleri tercümanla netleştirin.",
+      },
+      {
+        question: "Osmanlıca belgeler için transkripsiyon yapılabiliyor mu?",
+        answer:
+          "Evet, Osmanlıca metin ve belgeler için Latin harflerine transkripsiyon talebi iletebilirsiniz. Belgenin okunabilirliği ve durumu değerlendirilerek çalışma kapsamı, teslim süresi ve ücret belirlenir.",
+      },
+      {
+        question: "Çeviri veya transkripsiyon ücreti nasıl belirlenir?",
+        answer:
+          "Ücret; dil, metnin uzunluğu ve uzmanlık düzeyi, belge okunabilirliği, teslim tarihi ve istenen ek işlemlere göre değişebilir. Sabit fiyat varsaymayın; kapsamı ve varsa noter/apostil masraflarını önceden yazılı olarak teyit edin.",
+      },
+    ],
+    keywords: [
+      "Kahramanmaraş tercüman",
+      "Maraş tercüme",
+      "yeminli tercüman",
+      "yeminli tercüme",
+      "resmî belge çevirisi",
+      "Osmanlıca transkripsiyon",
+      "Osmanlıca transkript",
+    ],
+  },
 ];
 
 export function getServiceBySlug(slug: string) {

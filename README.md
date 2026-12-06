@@ -24,6 +24,8 @@ npm run build
 - `/hizmetler/petek-temizleme`
 - `/hizmetler/dogalgaz-tesisati`
 - `/hizmetler/evde-hemsirelik`
+- `/hizmetler/ozel-ders`
+- `/hizmetler/tercumanlik`
 - `/hizmetler/e-ticaret-danismanligi`
 - `/hizmetler/yazilim-gelistirme`
 - `/hizmetler/yapay-zeka-otomasyon`

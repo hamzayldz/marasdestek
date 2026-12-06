@@ -7,7 +7,7 @@ const homeFaqs = [
   {
     question: "Maraş Destek hangi hizmetleri sunuyor?",
     answer:
-      "Ev ve iş yeri temizliği, halı yıkama, koltuk temizleme, petek temizleme, doğalgaz tesisatı, evde hemşirelik, e-ticaret danışmanlığı, yazılım geliştirme ve yapay zekâ otomasyonu alanlarında hizmet talebinizi ilgili sağlayıcılarla buluşturuyoruz.",
+      "Ev ve iş yeri temizliği, halı yıkama, koltuk temizleme, petek temizleme, doğalgaz tesisatı, evde hemşirelik, ortaokul ve lise özel dersleri, çevirmenlik, yeminli tercümanlık, Osmanlıca transkripsiyon, e-ticaret danışmanlığı, yazılım geliştirme ve yapay zekâ otomasyonu alanlarında hizmet talebinizi ilgili sağlayıcılarla buluşturuyoruz.",
   },
   {
     question: "Hizmet ücretini nasıl öğrenebilirim?",
